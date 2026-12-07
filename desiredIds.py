@@ -1,0 +1,23 @@
+desiredIds = [
+    "69c5800d4bbe4a9ff9a8a0c5",  # crispy
+    "69c128dd1a73b240b654753d",  # finneon
+    "69e2ea8ae084a135a2f62edf",  # hayes
+    "69bdd10f3a92bf78e1b6d7a0",  # wgg
+    "6a699089fdff3d3e3ee61a1d",  # isnotbot
+    "69c57a644bbe4a9ff9a89675",  # mzwaqman
+    "69dcfb5cba611eea9c0e9e2c",  # mineking
+    "69c6ab6be8e0723d8d897560",  # cfanning
+    "69bd64c6729f0372f3a15738",  # joris
+    "69bee7979272ec2edd6cb3a8",  # ivor
+    "69d7cee8ba611eea9c0e1de5",  # zith
+    "6a079c2c73c04ec390fe20ac",  # ogname
+    "69c4f063dc4623cc434633f1",  # ravin
+    "69c6a843e8e0723d8d89712b",  # darktigr
+    "6a614527fdff3d3e3ee5ce61",  # wynter
+    "69bf579411fed03a0010dbd6",  # bfslego
+    "6a565764fdff3d3e3ee573d4",  # danzan
+    "69bd46e6729f0372f3a152fa",  # chao
+    "69bfdff311fed03a0010f498",  # sunny
+    "69bd450a729f0372f3a1528a",  # z3
+    "69bd59c2729f0372f3a15596"   # ketari
+]
